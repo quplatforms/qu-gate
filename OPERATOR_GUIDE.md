@@ -19,9 +19,8 @@ The AI that produced the work believes the work is correct. Asking it to double-
 mostly returns a more confident version of the first answer. So you make a rule: **the
 producer may not approve its own work.** Approval has to come from a reviewer that runs on
 different models, has no stake in the work being finished, and is told to look for what is
-wrong. Qu Review is that reviewer: a three-analyst panel (a skeptic, a subject expert, a
-user advocate) on a different vendor's models than ChatGPT, Codex or Claude, callable from
-inside the same conversation. Your AI calls it, reads the verdict, fixes what it found,
+wrong. Qu Review is that reviewer: an independent AI reviewer on a different vendor's model
+than ChatGPT, Codex or Claude, callable from inside the same conversation. Your AI calls it, reads the verdict, fixes what it found,
 and calls it again. You make the final decision.
 
 ## 2. Connect it
@@ -204,7 +203,7 @@ matters. That is normal, and it is where the value is.
   submitted. If you did not send it, it was not reviewed.
 - It does not replace tests, CI, a lawyer, an editor, or you. It is one independent check
   in a process that should have others.
-- It is a panel of language models and can be wrong. That is why the producer can record a
+- It is a language model and can be wrong. That is why the producer can record a
   disagreement and you make the call.
 
 ## 9. Volume and fair use
