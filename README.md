@@ -4,8 +4,8 @@
 
 One block for your `AGENTS.md` or `CLAUDE.md` that makes an independent reviewer a
 required step before anything your coding agent produces is called merge-ready, released,
-or done. The reviewer is [Qu Review](https://qureview.ai): a three-perspective panel on a
-different vendor's models than the agent doing the work, reachable from Codex, Claude
+or done. The reviewer is [Qu Review](https://qureview.ai): an independent AI reviewer on
+a different vendor's model than the agent doing the work, reachable from Codex, Claude
 Code, ChatGPT, Claude, Cursor or any MCP client, inside the same session.
 
 Three files do the work:
@@ -89,7 +89,7 @@ day are in [`OPERATOR_GUIDE.md`](OPERATOR_GUIDE.md).
 
 Qu Review does not clone your repository, run your code, or open your files. It reviews
 what is submitted. It does not replace tests, CI or you; it is one independent check in a
-process that should have others. It is a panel of language models and can be wrong,
+process that should have others. It is a language model and can be wrong,
 which is why the protocol lets the agent record a disagreement and leaves the decision to
 a human.
 
